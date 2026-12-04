@@ -121,3 +121,17 @@ GitHub: [tapshaleambika8](https://github.com/tapshaleambika8)
 ## 📌 Project Status
 
 Developed as an AI-powered web development project to explore full-stack development and Generative AI integration.
+
+## 📸 Project Screenshots
+
+### Dashboard
+![Dashboard](screenshots/dashboard.webp)
+
+### Recent Trips
+![Recent Trips](screenshots/recent-trips.webp)
+
+### My Trips
+![My Trips](screenshots/my-trips.webp)
+
+### Generated AI Itinerary
+![Generated Itinerary](screenshots/itinerary.webp)
